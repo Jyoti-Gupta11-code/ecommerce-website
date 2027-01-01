@@ -241,3 +241,21 @@ npm install
 npm run dev
 # Dashboard will run on http://localhost:5174
 ```
+
+
+## 📁 Repository Structure
+
+| Path | What it contains |
+| --- | --- |
+| `frontend/` | React client — product pages, cart, voice assistant UI |
+| `Admin/` | Admin dashboard for managing products and orders |
+| `backend/` | Node.js + Express API — auth, products, search and cart routes |
+| `.env.example` | Template for the environment variables listed above |
+| `DEPLOYMENT.md` | Deployment notes for this project |
+| `render.yaml` | Render service configuration |
+
+## 🔧 Before You Run It
+
+- Create the `.env` files from `.env.example` and fill in your own MongoDB, JWT, Cloudinary, Stripe, Razorpay and Gemini values — never commit real secrets.
+- Start the backend first (`npm run dev` in `backend/`, port 4000), then the frontend (port 5173) and Admin dashboard (port 5174).
+- Voice features need a browser with microphone access; allow the microphone permission when prompted.
